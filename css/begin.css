@@ -1,0 +1,206 @@
+/* basis instellingen */
+body, html   {
+    height: 100%;
+    width: 100%;
+    margin: auto 0;
+    padding: auto 0;
+    background-color:burlywood;
+}
+
+/* Header structuur instellingen */
+header {
+    height: 10%;
+    background-color: azure;
+    margin-top: -1.4rem;
+    padding-top: 1.5rem;
+}
+/* website titel = Project Kamishibai */
+#Titlewebsite {
+    text-align: center;
+    position: relative;
+    top: 0.5rem;
+}
+
+/* Header links = links*/
+#websitelinks {
+    text-align: left;
+    padding-left: 2rem;
+    position: relative;
+    top: -4rem;
+}
+/* Header eindigt */
+
+/* Asides start here */
+
+/* left aside structuur instellingen */
+.left {
+    background-color: azure;
+    height: 100%;
+    width: 24%;
+    margin-top: 1%;
+    margin-right: 1%;
+    float: left;
+}
+
+/* Afmetingen van de text in de linker aside */
+
+#afmetingen {
+    text-align: center;
+    padding-top: 1rem;
+}
+
+* {box-sizing:border-box}
+
+/* Carrousel container */
+.carouselcontainer {
+  max-width: 1000px;
+  position: relative;
+  margin: auto;
+}
+
+/* Verstopt die img standaard */
+.mySlides1, .mySlides2 {
+  display: none;
+  text-align: center;
+}
+
+/* vorige en volgende knoppen */
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  margin-top: -22px;
+  padding: 16px;
+  color: black;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+}
+
+/* positie van "next" knop */
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+  color: black;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover, .next:hover {
+  background-color: rgba(150, 161, 161, 0.897);
+}
+
+/* Text Caption */
+.text {
+  color: #f1f1f1;
+  font-size: 15px;
+  padding: 8px 12px;
+  position: absolute;
+  bottom: 8px;
+  width: 100%;
+  text-align: center;
+}
+
+/* Nummer text 1/5 - 5/5 */
+.numbertext {
+  color: #5c5151;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+/* Punten onder de images*/
+.dot {
+  cursor: pointer;
+  height: 15px;
+  width: 15px;
+  margin: 0.5rem;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.active, .dot:hover {
+  background-color: black;
+}
+
+/* Fading animatie */
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@keyframes fade {
+  from {opacity: .4}
+  to {opacity: 1}
+}
+
+/* Other people's results CREDITS en afbeeldingen */
+.voorbeeld1 {
+    margin-right: 1.10%;
+}
+
+.credits1 {
+    float: right;
+    position: relative;
+    margin-right: 38%;
+    
+}
+
+.voorbeeld2 {
+    margin-right: 0.2%;
+}
+
+.credits2 {
+  margin-right: 43%;
+  float: right;
+  position: relative;
+}
+
+.voorbeeld3 {
+    margin-right: 0.2%;
+}
+
+.credits3 {
+  margin-right: 37%;
+  float: right;
+  position: relative;
+}
+/* Einde Credits en afbeeldingen */
+
+/* right aside structuur instellingen */
+.right  {
+    background-color: azure;
+    height: 100%;
+    width: 25%;
+    margin-top: 1%;
+    margin-left: 1%;
+    float: right;
+
+}
+
+/* Right aside title = Other people's results */
+#peopleresults  {
+    text-align: center;
+}
+
+/* Asides end here */
+
+/*section structuur instellingen */
+section {
+    height: 100%;
+    width: 49%;
+    background-color: azure;
+    float: left;
+    margin-top: 1%;
+
+}
+
+/* titel in section = How to build a kamishibai theatre */
+#titelsection {
+    text-align: center;
+}

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title> Project Kamishibai </title>
+    <link rel="stylesheet" href="css/begin.css">
+</head>
+
+<body>
+    <header>
+        <h1 id="Titlewebsite"> Project Kamishibai </h1>
+        <h3 id="websitelinks"> Links: </h3>
+    </header>
+    
+    <aside class="left">
+            <h2 id="afmetingen"> Measurements </h2>
+    <div class="carouselcontainer">
+        <div class="mySlides1">
+            <div class="numbertext"></div>
+            <img src="img/afmeting1.jpg" style="width:80%">
+        </div>
+
+        <div class="mySlides1">
+            <div class="numbertext"></div>
+            <img src="img/afmeting2.jpg" style="width:80%">
+        </div>
+
+        <div class="mySlides1">
+            <div class="numbertext"></div>
+            <img src="img/afmeting3.jpg" style="width:80%">
+        </div>
+
+        <div class="mySlides1">
+            <div class="numbertext"></div>
+            <img src="img/afmeting4.jpg" style="width:80%">
+        </div>
+
+        <div class="mySlides1">
+            <div class="numbertext"></div>
+            <img src="img/afmeting5.jpg" style="width:80%">
+        </div>
+
+        <div class="mySlides1">
+            <div class="numbertext"></div>
+            <img src="img/afmeting6.jpg" style="width:80%">
+        </div>
+
+        <div class="mySlides1">
+            <div class="numbertext"></div>
+            <img src="img/afmeting7.jpg" style="width:80%">
+        </div>
+
+        <a class="prev" onclick="plusSlides(-1, 0)">&#10094;</a>
+        <a class="next" onclick="plusSlides(1, 0)">&#10095;</a>
+    </div>
+        <br>
+
+        <div style="text-align:center">
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+            <span class="dot" onclick="currentSlide(4)"></span>
+            <span class="dot" onclick="currentSlide(5)"></span>
+            <span class="dot" onclick="currentSlide(6)"></span>
+            <span class="dot" onclick="currentSlide(7)"></span>
+        </div>
+    </aside>
+
+    <section>
+        <img src""> <h2 id="titelsection"> How to build a kamishibai theatre </h2>
+    </section>
+
+    <aside class="right"> 
+        <h2 id="peopleresults"> Other people's results </h2>   
+        <div class="carouselcontainer">
+        <div class="mySlides2">
+            <div class="numbertext"></div>
+            <img class="voorbeeld1" src="img/voorbeeld1.jpg" style="width:80%">
+            <a class="credits1" href="https://www.instructables.com/Kamishibai-theater/" target ="_blank"> Michel Moermans </a>
+        </div>
+
+        <div class="mySlides2">
+            <div class="numbertext"></div>
+            <img src="img/voorbeeld2.jpg" style="width:80%">
+            <a class="credits2" href="https://www.cutoutandkeep.net/projects/kamishibai" target ="_blank"> Saskia F. </a>
+        </div>
+
+        <div class="mySlides2">
+            <div class="numbertext"></div>
+            <img src="img/voorbeeld3.png" style="width:80%">
+            <a class="credits3" href="https://www.youtube.com/watch?v=ZIOEgWoCfg4" target ="_blank"> Don Bosco Medien </a>
+        </div>
+
+        <a class="prev" onclick="plusSlides(-1,1)">&#10094;</a>
+        <a class="next" onclick="plusSlides(1,1)">&#10095;</a>
+    </div>
+        <br>
+
+        <div style="text-align:center">
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+        </div>
+    </aside>
+
+<script>  
+let slideIndex = [1,1];
+/* Class the members of each slideshow group with different CSS classes */
+let slideId = ["mySlides1", "mySlides2"]
+showSlides(1, 0);
+showSlides(1, 1);
+
+function plusSlides(n, no) {
+  showSlides(slideIndex[no] += n, no);
+}
+
+function showSlides(n, no) {
+  let i;
+  let x = document.getElementsByClassName(slideId[no]);
+  if (n > x.length) {slideIndex[no] = 1}
+  if (n < 1) {slideIndex[no] = x.length}
+  for (i = 0; i < x.length; i++) {
+    x[i].style.display = "none";
+  }
+  x[slideIndex[no]-1].style.display = "block";
+}
+</script> 
+</body>
+</html>
